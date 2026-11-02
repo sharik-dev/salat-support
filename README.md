@@ -12,7 +12,9 @@ La direction artistique est celle de l'app : crème, sable, or, encre brune, tit
 serif, et les blocs portent le contour épais + la face extrudée du langage de formes.
 Si la DA de l'app bouge, `style.css` bouge avec.
 
-`privacy.html` décrit deux choses que le code doit continuer de rendre vraies : la seule
-requête réseau est celle des pubs Google AdMob (depuis la 1.2), et les enregistrements
-vocaux ne quittent pas l'appareil. Les
+`privacy.html` décrit ce que le code doit continuer de rendre vrai : le réseau ne sert
+qu'aux pubs Google AdMob (depuis la 1.2) et aux statistiques anonymes envoyées à
+sharik.fr/metrics (depuis la 1.3, liste des évènements dans `Salat/Services/Telemetry.swift`),
+et les enregistrements vocaux ne quittent pas l'appareil. Ajouter un évènement qui
+transporte autre chose qu'un identifiant d'étape ou un oui/non, c'est rouvrir cette page. Les
 modifier dans l'app sans les modifier ici transforme cette page en déclaration fausse.
